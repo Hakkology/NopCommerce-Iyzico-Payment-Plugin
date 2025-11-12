@@ -1,0 +1,56 @@
+<style>
+    .Iyzico-creditcard-card {
+        width: 100%;
+        margin: 0 0 25px;
+    }
+
+    .iyzico-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 8px 0 12px;
+        border-bottom: 1px solid #eee;
+    }
+
+        .iyzico-header h2 {
+            margin: 0;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+    .iyzico-logo {
+        height: 36px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .banks-separator {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        margin: 12px 0 16px;
+        overflow: hidden;
+    }
+
+        .banks-separator img {
+            display: block;
+            height: 60px; /* hepsi ayný hizada */
+            width: auto; /* en-boy oraný korunur */
+            object-fit: contain;
+        }
+
+</style>
+
+@* <div class="iyzico-header">
+
+    <img src="~/Plugins/Payments.Iyzico/Content/logoekle.png"
+         alt="iyzico" class="iyzico-logo" loading="lazy" />
+</div> *@
+
+@* <h2>@T("Plugins.Payments.Iyzico.PaymentHeader")</h2> *@
+<div class="banks-separator">
+    <img src="~/Plugins/Payments.Iyzico/Content/bankalar.png"
+         alt="Bankalar þerit 1" loading="lazy" />
+</div>

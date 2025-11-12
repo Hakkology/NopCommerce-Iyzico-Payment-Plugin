@@ -1,0 +1,17 @@
+@model IyzicoPaymentInfoModel
+@inject INopHtmlHelper _nopHtmlHelper
+
+@* @{
+    _nopHtmlHelper.AddCssFileParts("~/Plugins/Payments.Iyzico/Content/iyzicoPaymentInfo.css");
+}
+ *@
+<div class="payment-info">
+    @await Component.InvokeAsync("IyzicoPaymentHeader")
+    @* <h3>@T("Plugins.Payments.Paytr.Data")</h3> *@
+    <br />
+    <div class="row d-flex">
+        <div class="col-md-12">
+            @await Component.InvokeAsync("IyzicoPaymentInfoForm", new { model = Model })
+        </div>
+    </div>
+</div>

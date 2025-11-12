@@ -1,0 +1,17 @@
+﻿.section.payment-info {
+  display: flex;
+  justify-content: center;
+}
+
+  .section.payment-info .payment-info {
+    max-width: 640px;
+    width: 100%;
+  }
+
+.payment-info .row {
+  margin: 0;
+}
+
+.payment-info .col-md-12 {
+  padding: 0;
+}

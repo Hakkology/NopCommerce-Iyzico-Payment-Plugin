@@ -1,0 +1,11 @@
+{
+  "Group": "Payment methods",
+  "FriendlyName": "Iyzico",
+  "SystemName": "Payments.Iyzico",
+  "Version": "1.00",
+  "SupportedVersions": [ "4.80", "4.70" ],
+  "Author": "Neytek Yazılım ve Teknoloji A.Ş",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Payments.Iyzico.dll",
+  "Description": "Bu eklenti Iyzico ile ödeme hizmetlerini etkinleştirir."
+}
